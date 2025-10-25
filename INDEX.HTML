@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Selectors - Nature Theme 🌳</title>
+    <style>
+        /* UNIVERSAL SELECTOR */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* BODY WITH GREEN BACKGROUND */
+        body {
+            background: linear-gradient(to bottom, #A8E6A3, #4CAF50);
+            /* green gradient */
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 30px;
+        }
+
+        /* ELEMENT SELECTOR */
+        h1,
+        h2,
+        p {
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: darkgreen;
+            text-align: center;
+        }
+
+        h2 {
+            color: forestgreen;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+            color: #2E7D32;
+            /* Dark green text */
+            border: 2px solid green;
+            padding: 15px;
+            border-radius: 10px;
+            background-color: #E0F2F1;
+            /* Light green paragraph background */
+            max-width: 600px;
+        }
+
+        /* CLASS SELECTOR */
+        .highlight {
+            background-color: rgba(144, 238, 144, 0.6);
+            padding: 3px 5px;
+            border-radius: 3px;
+        }
+
+        /* ID SELECTOR */
+        #important {
+            font-weight: bold;
+            color: darkgreen;
+        }
+
+        /* GROUP SELECTOR */
+        span,
+        strong {
+            color: forestgreen;
+        }
+
+        /* HORIZONTAL LINE STYLING */
+        hr {
+            width: 60%;
+            border: 2px solid green;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ELEMENT SELECTOR -->
+    <h1>🌳 My CSS Nature Project 🌿</h1> <!-- This is an element -->
+
+    <h2>Element Selector Example (h2)</h2>
+    <p>
+        Trees are essential for life on Earth. They give us oxygen, shade, and beauty. <!-- Element selector -->
+    </p>
+
+    <!-- CLASS SELECTOR -->
+    <h2>Class Selector Example (.highlight)</h2>
+    <p class="highlight">
+        🌱 Planting more trees helps fight climate change and supports wildlife. <!-- Class selector -->
+    </p>
+
+    <!-- ID SELECTOR -->
+    <h2>ID Selector Example (#important)</h2>
+    <p>
+        <strong id="important">🌳 Caring for trees ensures a healthy future</strong> for everyone. <!-- ID selector -->
+    </p>
+
+    <!-- GROUP SELECTOR -->
+    <h2>Group Selector Example (span, strong)</h2>
+    <p>
+        <span>🌿 Forests</span> and <strong>trees</strong> help maintain ecological balance. <!-- Group selector -->
+    </p>
+
+    <!-- INLINE CSS -->
+    <h2>Inline CSS Example</h2>
+    <p style="color: darkblue; font-style: italic;">
+        🌞 Nature gives us air, beauty, and peace. Taking care of it is our responsibility! <!-- Inline CSS -->
+    </p>
+
+    <!-- HORIZONTAL LINE -->
+    <hr> <!-- Separator -->
+
+    <p>
+        This project demonstrates all CSS selectors: element, class, ID, group, universal, and inline. ✅
+    </p>
+
+</body>
+
+</html>
